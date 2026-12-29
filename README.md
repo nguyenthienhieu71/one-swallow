@@ -1,64 +1,66 @@
-# Một Cánh Én
+# One Swallow
 
-Game nhập vai 3D giải cứu Trái Đất. Bạn tỉnh dậy một mình trên một con tàu, cách nhà 612 lần khoảng cách từ Trái Đất tới Mặt Trời, và không nhớ vì sao. Một hố đen đang bay về phía Hệ Mặt Trời. Vũ khí duy nhất của bạn là vật lý.
+A 3D role-playing game about saving Earth. You wake up alone on a ship, 612 times farther from home than the Sun is, and you cannot remember why. A black hole is heading for the Solar System. Physics is the only weapon you have.
 
-**[Chơi ngay](https://nguyenthienhieu71.github.io/mot-canh-en/)** · Máy tính và điện thoại · Tiếng Việt và English · Tự lưu
+**[Play now](https://nguyenthienhieu71.github.io/mot-canh-en/)** · Desktop and mobile · English and Vietnamese · Saves by itself
 
-![Bờ biển thủy tinh bên một hố đen khổng lồ](docs/1.jpg)
+The Vietnamese title is *Một Cánh Én*, from the proverb "one swallow does not make a spring".
 
-## Có gì trong game
+![A glass shore beside a giant black hole](docs/1.jpg)
 
-- **Năm chương, ba thế giới** để đi lại tự do: con tàu hình vành tự quay, một hành tinh không có mặt trời, và một bờ biển nơi một giờ bằng tám năm ở nhà.
-- **Hai người bạn đồng hành:** Cò, máy tính của tàu, và Đóm, một sinh vật nói chuyện bằng màu sắc và đang giấu bạn một điều.
-- **Én, em gái bạn,** lớn dần lên qua từng lá thư. Góc màn hình luôn hiện tuổi của hai người.
-- **Nhập vai:** chọn quá khứ, lên cấp, bốn chỉ số, 14 định luật để học. Lời bạn nói và những gì bạn làm dọc đường đổi cách câu chuyện khép lại. Có hai kết thúc.
-- **Trận đấu là tai nạn vũ trụ,** không phải quái vật. Đọc dấu hiệu, rồi chọn định luật hợp với nó. Đám cháy cần oxy, nên hãy cắt oxy.
-- **Sáu câu đố** dùng công thức thật: trọng lực nhân tạo, chuyển quỹ đạo, định vị bằng sao xung, cú giật của hai hố đen…
-- **Sổ tay 38 khái niệm** về vũ trụ. Mỗi mục ghi rõ là đã kiểm chứng, lý thuyết, giả thuyết hay hư cấu.
+## What is in it
 
-![Bên trong con tàu hình vành](docs/2.jpg)
-![Chống lại cái lạnh âm 230 độ](docs/3.jpg)
+- **Five chapters and three worlds** to walk around in: a spinning ring-shaped ship, a planet with no sun, and a shore where one hour is eight years at home.
+- **Two companions:** Cò, the ship's computer, and Đóm, a creature that speaks in colours and is hiding something from you.
+- **Én, your little sister,** who grows up letter by letter. Both your ages are always on screen.
+- **Role-playing:** choose a past, level up, raise four traits, and learn 14 laws of physics. What you say and do along the way changes how the story closes. There are two endings.
+- **Fights are accidents in space,** not monsters. Read the sign, then pick the law that fits. Fire needs oxygen, so cut the oxygen.
+- **Six puzzles** built on real formulas: artificial gravity, orbit transfers, navigating by pulsars, the kick of two merging black holes, and more.
+- **A notebook of 38 ideas** about the universe. Each one is labelled as tested, theory, hypothesis or fiction.
 
-## Vật lý thật ở đâu
+![Inside the ring-shaped ship](docs/2.jpg)
+![Fighting the cold at minus 230 degrees](docs/3.jpg)
 
-- Lữ Khách nặng bằng 10 Sao Mộc nên chân trời sự kiện có bán kính 28 m. Nó bay 100 km/s, nên 29 năm nữa mới tới nơi thì đang cách Mặt Trời 612 AU, và thư từ nhà đi mất ba ngày rưỡi.
-- Vành tàu bán kính 24 m phải quay khoảng 6 vòng mỗi phút để có trọng lực như Trái Đất. Viên bi thả trong đó rơi lệch đúng theo hiệu ứng Coriolis.
-- Lời giải cuối dựa trên một dự đoán của thuyết tương đối rộng: hai hố đen lệch cỡ khi sáp nhập phát sóng hấp dẫn không đều, nên hố đen mới bị giật lùi. Game dùng công thức gần đúng của Fitchett, mạnh nhất khoảng 175 km/s.
-- Bầu trời quanh các hố đen được bẻ cong bằng tính toán trên card đồ họa, không dùng ảnh.
+## Where the physics is real
 
-## Chỗ nào chưa thật
+- The Wanderer has the mass of 10 Jupiters, so its event horizon has a radius of 28 m. It moves at 100 km/s, so with 29 years to go it is 612 AU from the Sun, and a letter from home takes three and a half days.
+- The ring of the ship has a radius of 24 m and must turn about 6 times a minute to feel like Earth. A ball dropped inside it drifts sideways, exactly as the Coriolis effect says.
+- The final solution rests on a prediction of general relativity: when two black holes of different mass merge, they give off gravitational waves unevenly, and the new black hole recoils. The game uses Fitchett's approximate formula, which peaks at about 175 km/s.
+- The sky around the black holes is bent by calculation on the graphics card, not by using pictures.
 
-- Chưa ai thấy hố đen nguyên thủy, lỗ sâu, hay người ngủ đông nhiều năm. Đóm và Cổng là hư cấu.
-- Lữ Khách và Hạt Mầm được vẽ to hơn thật rất nhiều để bạn nhìn thấy được.
-- Để một giờ bằng tám năm, hành tinh phải ở cực sát một hố đen khổng lồ quay gần tốc độ tối đa. Hố đen trên trời trong game được vẽ như loại không quay.
-- Công thức cú giật chỉ đúng cho hai hố đen không quay. Đường bay sau cú giật được tính là đường thẳng.
-- Trận đấu là trò chơi: các con số sức và nguy hiểm không phải đại lượng vật lý.
+## What is not real
 
-Mô típ được gợi cảm hứng từ *Interstellar* và *Project Hail Mary*. Cốt truyện, nhân vật, hình ảnh và âm thanh trong game là của riêng dự án này.
+- Nobody has ever seen a primordial black hole, a wormhole, or a person hibernating for years. Đóm and the Gate are fiction.
+- The Wanderer and the Seed are drawn far larger than they would be, so that you can see them.
+- For one hour to equal eight years, the planet must sit extremely close to a giant black hole spinning almost as fast as possible. The one in the game's sky is drawn as if it did not spin.
+- The recoil formula only holds for two black holes that do not spin. The path after the kick is treated as a straight line.
+- Fights are a game: the numbers for strength and danger are not physical quantities.
 
-## Mã nguồn
+The motif was inspired by *Interstellar* and *Project Hail Mary*. The story, characters, art and sound are this project's own.
 
-| Tệp | Việc |
+## Code
+
+| File | What it does |
 |---|---|
-| `src/story.ts` | Toàn bộ cốt truyện, tách khỏi phần hiển thị |
-| `src/battle.ts` | Định luật, tai nạn, luật trận đấu |
-| `src/physics.ts` | Công thức, đơn vị SI |
-| `src/codex.ts` | Sổ tay khái niệm |
-| `src/puzzles.ts` | Sáu câu đố |
-| `src/world.ts`, `models.ts`, `sky.ts` | Thế giới 3D, nhân vật, bầu trời |
-| `src/sound.ts` | Nhạc và tiếng động, tạo ngay trong trình duyệt |
+| `src/story.ts` | The whole story, kept apart from the display |
+| `src/battle.ts` | Laws, accidents and the rules of a fight |
+| `src/physics.ts` | Formulas, in SI units |
+| `src/codex.ts` | The notebook |
+| `src/puzzles.ts` | The six puzzles |
+| `src/world.ts`, `models.ts`, `sky.ts` | The 3D world, the characters, the sky |
+| `src/sound.ts` | Music and sound effects, made in the browser |
 
-Test chơi truyện từ đầu tới cuối 120 lần với lựa chọn ngẫu nhiên để chắc rằng không có ngõ cụt, và đo rằng người đọc dấu hiệu thắng nhiều hơn hẳn người bấm bừa.
+The tests play the story from start to end 120 times with random choices to make sure there are no dead ends, and check that a player who reads the signs wins far more often than one who guesses.
 
-## Chạy trên máy
+## Run it locally
 
 ```bash
 npm install
-npm run dev      # mở http://localhost:5173
+npm run dev      # opens at http://localhost:5173
 npm test
-npm run build    # ra thư mục dist, chỉ gồm tệp tĩnh
+npm run build    # writes static files to dist
 ```
 
-Cần Node 22.18 trở lên. Mỗi lần đẩy lên `main`, GitHub Actions chạy test, build rồi đưa lên GitHub Pages. Thêm `?skip=gate` (hoặc tên cảnh khác trong `src/story.ts`) vào địa chỉ để nhảy thẳng tới một cảnh khi thử.
+You need Node 22.18 or newer. Every push to `main` runs the tests on GitHub Actions, builds, and deploys to GitHub Pages. To jump to a scene while testing, add `?skip=gate` (or another scene name from `src/story.ts`) to the address.
 
-Dùng [three.js](https://threejs.org) (MIT). Phông chữ Anybody và Be Vietnam Pro theo giấy phép SIL Open Font License. Mã nguồn theo giấy phép [MIT](LICENSE).
+Built with [three.js](https://threejs.org) (MIT). Fonts: Anybody and Be Vietnam Pro, under the SIL Open Font License. Code: [MIT](LICENSE).

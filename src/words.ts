@@ -33,8 +33,8 @@ export const TRAITS: Record<Trait, { name: Pair; does: Pair }> = {
 };
 export const SURE: Record<Sure, Pair> = { fact: ['Đã kiểm chứng', 'Confirmed'], theory: ['Lý thuyết vững', 'Strong theory'], guess: ['Mới là giả thuyết', 'Only a hypothesis'], story: ['Hư cấu', 'Fiction'] };
 export const TAGS: Record<Tag, Pair> = { push: ['lực đẩy', 'push'], spin: ['chuyển động quay', 'spin'], gas: ['khí', 'gas'], fire: ['lửa', 'fire'], heat: ['nhiệt', 'heat'], far: ['khoảng cách', 'distance'], energy: ['va chạm', 'impact'], wave: ['sóng', 'waves'], gravity: ['lực hút', 'gravity'], time: ['thời gian', 'time'] };
-let lang: Lang = 'vi';
-try { const l = localStorage.getItem('lang'); lang = l === 'en' || l === 'vi' ? l : /^vi/i.test(navigator.language) ? 'vi' : 'en'; } catch { /* storage can be blocked */ }
+let lang: Lang = 'en';
+try { const l = localStorage.getItem('lang'); if (l === 'vi') lang = l; } catch { /* storage can be blocked */ }
 export const current = () => lang;
 export function setLang(l: Lang) { lang = l; try { localStorage.setItem('lang', l); } catch { /* fine */ } }
 export const p = (x: Pair) => x[lang === 'vi' ? 0 : 1];
