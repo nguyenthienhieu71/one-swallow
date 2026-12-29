@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Một Cánh Én</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="description" content="Game nhập vai 3D: một hố đen đang bay về phía Trái Đất, và vũ khí duy nhất của bạn là vật lý.">
+<meta name="theme-color" content="#040307">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Một Cánh Én">
+<meta property="og:description" content="Game nhập vai 3D giải cứu Trái Đất bằng các định luật vật lý.">
+<meta property="og:image" content="https://nguyenthienhieu71.github.io/mot-canh-en/og.jpg">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="preload" href="./fonts/anybody-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script type="module" src="/src/main.ts"></script>
+</head>
+<body class="menu">
+<canvas id="view" role="img" data-ta="scene"></canvas>
+<div id="veil" aria-hidden="true"></div><div id="flash" aria-hidden="true"></div>
+<header>
+  <a class="mark" href="https://nguyenthienhieu71.github.io/">thiện hiếu</a>
+  <button id="book" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3zM5 17a3 3 0 013-3h11M9 8h6"/></svg><span data-t="book"></span></button>
+  <button id="sound" type="button" aria-pressed="true" data-ta="sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 19V5L7.5 9.5z"/><path class="waves" d="M15.5 9a4 4 0 010 6M18 6.5a8 8 0 010 11"/></svg></button>
+  <button id="lang" type="button"><span lang="vi">VI</span><span lang="en">EN</span></button>
+</header>
+<main>
+  <section id="menu" aria-labelledby="title">
+    <h1 id="title"><span></span> <span></span></h1>
+    <div><p class="lede" data-t="lede"></p><p class="cta"><button class="btn" id="start" type="button"></button><button class="btn ghost" id="again" type="button" hidden></button></p><p id="how"></p></div>
+  </section>
+  <section id="hud">
+    <div id="goal"><span data-t="goal"></span><b></b></div>
+    <dl id="ages"><div><dt data-t="you"></dt><dd id="a-you"></dd></div><div class="h"><dt data-t="sister"></dt><dd id="a-en"></dd></div></dl>
+    <div id="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg><span></span></div>
+    <button id="act" type="button" hidden><kbd>E</kbd><span></span></button>
+    <div id="stick" aria-hidden="true"><i></i></div>
+  </section>
+  <section id="talk" hidden><div class="who"><i aria-hidden="true"></i><b></b></div><p id="line" role="status"></p><div id="choices"></div><button id="next" type="button" data-ta="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></section>
+  <section id="card" hidden></section>
+  <section id="fight" hidden aria-live="off">
+    <div class="foe"><h2 tabindex="-1"></h2><div class="bar"><i></i></div><p class="sign"></p><p class="coming"></p></div>
+    <p class="tell" role="status"></p>
+    <div class="me"><div class="stat"><span data-t="life"></span><div class="bar"><i></i></div><b></b><em></em></div><div class="calm"><span data-t="calm"></span><i></i><i></i><i></i></div></div>
+    <div class="laws"></div>
+    <div class="turn"><button class="btn ghost" id="help" type="button" data-t="help"></button><button class="btn" id="done" type="button" data-t="done"></button></div>
+  </section>
+  <section id="puzzle" hidden></section>
+  <section id="notes" hidden role="dialog" aria-modal="true" aria-labelledby="notes-h"></section>
+  <section id="end" hidden></section>
+  <p id="fail" hidden></p>
+</main>
+</body>
+</html>
