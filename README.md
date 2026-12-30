@@ -2,7 +2,7 @@
 
 A 3D role-playing game about saving Earth. You wake up alone on a ship, 612 times farther from home than the Sun is, and you cannot remember why. A black hole is heading for the Solar System. Physics is the only weapon you have.
 
-**[Play now](https://nguyenthienhieu71.github.io/mot-canh-en/)** · Desktop and mobile · English and Vietnamese · Saves by itself
+**[Play now](https://nguyenthienhieu71.github.io/one-swallow/)** · Desktop and mobile · English and Vietnamese · Saves by itself
 
 The Vietnamese title is *Một Cánh Én*, from the proverb "one swallow does not make a spring".
 
